@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Объявления</h1>
+<a href="{% url 'ad_create' %}" class="btn btn-success btn-lg mb-4">➕ Разместить объявление</a>
+<div class="row">
+    {% for ad in ads %}
+        <div class="col-md-4 mb-4">
+            <div class="card {% if ad.is_top %}border-warning{% endif %}">
+                {% if ad.image %}
+                    <img src="{{ ad.image.url }}" class="card-img-top" alt="{{ ad.title }}">
+                {% endif %}
+                <div class="card-body">
+                    <h5 class="card-title">{{ ad.title }} {% if ad.is_top %}<span class="badge bg-warning">VIP</span>{% endif %}</h5>
+                    <strong class="text-success fs-5">{{ ad.price }} ₸</strong>
+                    <a href="{% url 'ad_detail' ad.uid %}" class="btn btn-primary">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    {% empty %}
+        <p>Нет объявлений.</p>
+    {% endfor %}
+</div>
+{% endblock %}

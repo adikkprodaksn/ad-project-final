@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Профиль {{ user.username }}</h1>
+<h2>Мои объявления</h2>
+<ul>
+    {% for ad in user_ads %}
+        <li><a href="{% url 'ad_detail' ad.uid %}">{{ ad.title }}</a></li>
+    {% empty %}
+        <li>Нет объявлений.</li>
+    {% endfor %}
+</ul>
+<h2>Избранное</h2>
+<ul>
+    {% for fav in favorites %}
+        <li><a href="{% url 'ad_detail' fav.ad.uid %}">{{ fav.ad.title }}</a></li>
+    {% empty %}
+        <li>Нет избранных объявлений.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

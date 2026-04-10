@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ ad.title }}</h1>
+{% if ad.image %}
+    <img src="{{ ad.image.url }}" class="img-fluid mb-3" style="max-height: 300px;">
+{% endif %}
+<p>{{ ad.description }}</p>
+<p>Цена: {{ ad.price }} тг.</p>
+<p>Город: {{ ad.city.name }}</p>
+<p>Категория: {{ ad.category.name }}</p>
+<p>Автор: {{ ad.author.username }}</p>
+<p>Дата: {{ ad.created_at }}</p>
+<a href="{% url 'toggle_favorite' ad.uid %}" class="btn btn-outline-primary">
+    {% if user in ad.favorited_by.all %}Убрать из избранного{% else %}В избранное{% endif %}
+</a>
+{% if user == ad.author %}
+    <a href="{% url 'ad_update' ad.uid %}" class="btn btn-secondary">Редактировать</a>
+    <a href="{% url 'ad_delete' ad.uid %}" class="btn btn-danger">Удалить</a>
+{% endif %}
+{% endblock %}
