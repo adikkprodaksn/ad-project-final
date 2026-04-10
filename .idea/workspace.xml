@@ -4,24 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3d0b9444-cc73-4180-99d9-6f95b724d471" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject4.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/core_app/ad_confirm_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/core_app/ad_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/core_app/ad_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/core_app/ad_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/core_app/profile.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/core_app/review_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/registration/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/templates/registration/register.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core_app/urls.py" afterDir="false" />
-    </list>
+    <list default="true" id="3d0b9444-cc73-4180-99d9-6f95b724d471" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
